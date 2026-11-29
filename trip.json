@@ -1,0 +1,28 @@
+{
+  "slug": "england-wales-2024",
+  "title": "London, the Cotswolds, and Wales",
+  "summary": "All ten of us over Thanksgiving: the British Museum, the Proposal Tree in St James's Park, three West End shows, Windsor Castle, then the Cotswolds, a Welsh coal mine, Cardiff Castle, and Cheddar Gorge with Grandma and Grandpa.",
+  "status": "completed",
+  "type": "family",
+  "themes": ["history", "castles", "church history", "theater", "Thanksgiving"],
+  "when": "",
+  "start": "2024-11-20",
+  "end": "2024-11-29",
+  "group": "South family",
+  "stops": [
+    {"name": "London", "country": "United Kingdom", "lat": 51.507, "lng": -0.128},
+    {"name": "Windsor", "country": "United Kingdom", "lat": 51.484, "lng": -0.604},
+    {"name": "Bristol", "country": "United Kingdom", "lat": 51.455, "lng": -2.588},
+    {"name": "Gadfield Elm Chapel", "country": "United Kingdom", "lat": 51.997, "lng": -2.329},
+    {"name": "Moreton-in-Marsh (Cotswolds)", "country": "United Kingdom", "lat": 51.990, "lng": -1.701},
+    {"name": "Big Pit, Blaenavon", "country": "United Kingdom", "lat": 51.773, "lng": -3.105},
+    {"name": "Cardiff", "country": "United Kingdom", "lat": 51.482, "lng": -3.181},
+    {"name": "Cheddar Gorge", "country": "United Kingdom", "lat": 51.282, "lng": -2.766}
+  ],
+  "route": true,
+  "cover": "images/tree.jpg",
+  "cover_caption": "All ten of us at the Proposal Tree in St James's Park (family photo)",
+  "site": "https://andrewsouth.github.io/england-wales-2024/",
+  "visibility": "public",
+  "notes": "Built in Nov 2026 from the family blog (andrewandcourtenay.blogspot.com), same format as new-zealand-2018. Card for the travel atlas (andrewsouth/travel): run ./travel add ../england-wales-2024 from the travel repo once the site is live."
+}

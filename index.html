@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="The South family's Thanksgiving week in England and Wales, 2024: London, Windsor, the Cotswolds, Cardiff, and Cheddar Gorge.">
+<meta property="og:title" content="England and Wales 2024 · The South family">
+<meta property="og:description" content="The South family's Thanksgiving week in England and Wales, 2024: London, Windsor, the Cotswolds, Cardiff, and Cheddar Gorge.">
+<meta property="og:image" content="https://andrewsouth.github.io/england-wales-2024/images/parliament.jpg">
+<meta property="og:url" content="https://andrewsouth.github.io/england-wales-2024/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<title>England and Wales 2024 · The South family</title>
+<style>
+/* Tour page: a photo cover, the trip at a glance with the route map, the day-by-day table, the two islands, tips, and a closing banner. */
+:root{
+  --paper:#f5f6f3; --ink:#002E5D; --fg:#1F1F1F; --muted:#4A4A4A; --rule:#d9dcd6; --gold:#a5803c; --card:#ffffff;
+  --display:Georgia,"Times New Roman",serif; --body:Arial,Helvetica,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#11161d; --ink:#b9d2ee; --fg:#e6e8ea; --muted:#a6aeb8; --rule:#2a333e; --gold:#d6b06a; --card:#18202a; color-scheme:dark}}
+body{background:var(--paper);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55}
+a{color:inherit}
+.col{max-width:900px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:normal;text-wrap:balance;margin:0}
+.kicker{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
+
+.cover{position:relative;color:#f4f3ee;background:#1b2430 url("images/parliament.jpg") center 40%/cover no-repeat;min-height:min(80vh,640px);display:flex;align-items:flex-end}
+.cover::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,20,30,.05) 25%,rgba(14,20,30,.35) 55%,rgba(14,20,30,.85) 100%)}
+.cover .col{position:relative;width:100%;padding-block:120px 34px}
+.cover .kicker{color:#f1d9a6}
+.cover h1{font-size:clamp(2.6rem,8vw,4.6rem);line-height:1;margin-top:10px;letter-spacing:-.01em;text-shadow:0 1px 18px rgba(0,0,0,.35)}
+.cover h1 span{display:block;font-style:italic;font-size:.5em;color:#efe0bd;margin-top:10px;letter-spacing:0}
+.tagline{margin:18px 0 0;font-size:.9rem;letter-spacing:.06em;color:#dfe3e7}
+.tagline b{font-weight:normal;margin:0 8px;color:#f1d9a6}
+.who{margin:8px 0 0;font-size:.85rem;color:#c9d0d8}
+.credit-on{position:absolute;right:max(12px,env(safe-area-inset-right,0px));bottom:8px;font-size:.62rem;color:rgba(255,255,255,.6)}
+
+section{padding-block:44px 6px}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+.sh h2{font-size:1.75rem;color:var(--ink)}
+.sh .kicker{color:var(--gold);white-space:nowrap}
+.sh::after{content:"";flex:1;border-top:1px solid var(--rule);transform:translateY(-6px)}
+.lede{font-size:1.06rem;max-width:66ch;margin:0 0 20px}
+
+.glancewrap{display:grid;grid-template-columns:250px 1fr;gap:18px;align-items:start}
+.glance{display:grid;grid-template-columns:1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.glance div{background:var(--card);padding:11px 14px;display:grid;gap:2px;min-width:0}
+.glance span{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.glance b{font-family:var(--display);font-weight:normal;font-size:1.08rem;color:var(--ink)}
+.glance small{font-size:.8rem;color:var(--muted)}
+.legend{display:grid;gap:6px;font-size:.84rem;margin-top:14px}
+.legend a{display:flex;align-items:center;gap:8px;color:var(--fg);text-decoration:none}
+.legend a:hover{text-decoration:underline}
+.legend i{width:14px;height:14px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--rule);flex:none}
+.legend .ln{display:inline-block;width:22px;border-top:3px solid #9b3b2e;flex:none;vertical-align:middle;margin-right:4px}
+.legend .fl{border-top:3px dotted #18263a}
+.map{border-radius:4px;overflow:hidden;border:1px solid var(--rule);background:#e9e8e3}
+.map svg{display:block;width:100%;height:auto}
+@media (max-width:700px){.glancewrap{grid-template-columns:1fr}.glance{grid-template-columns:1fr 1fr}}
+
+.it{border-top:2px solid var(--ink)}
+.it .r{display:grid;grid-template-columns:44px minmax(0,1fr) 160px;gap:4px 16px;padding:10px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.it .hd{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:8px 0}
+.it .d{font-family:var(--display);font-style:italic;font-size:1.25rem;font-weight:bold}
+.it h3{font-size:1.04rem;color:var(--ink)}
+.it h3 a{text-decoration:none}.it h3 a:hover{text-decoration:underline}
+.it .ov{display:block;font-size:.78rem;color:var(--muted);margin-top:2px}
+.it p{margin:4px 0 0;font-size:.86rem;color:var(--muted)}
+.it .base{margin:0}
+.n{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--ink);color:#fff;font-family:var(--display);font-size:.66rem;margin:0 4px 0 8px;vertical-align:1px}
+.it p .n:first-child{margin-left:0}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .n{background:#2c4a6e}}
+@media (max-width:600px){.it .hd{display:none}.it .r{grid-template-columns:38px minmax(0,1fr)}.it .base{grid-column:2}}
+
+.islands{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.isl{background:var(--card);border-radius:4px;overflow:hidden;text-decoration:none;color:inherit;border-top:5px solid var(--c)}
+.isl img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.isl .tx{padding:12px 15px 16px}
+.isl .when{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--c);font-weight:bold}
+.isl h3{font-size:1.4rem;color:var(--ink);margin:3px 0 6px}
+.isl p{margin:0;font-size:.9rem;color:var(--muted)}
+.isl:hover h3{text-decoration:underline}
+@media (max-width:620px){.islands{grid-template-columns:1fr}}
+
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.tips div{background:var(--card);padding:12px 15px;display:grid;gap:4px;align-content:start}
+.tips b{font-family:var(--display);font-weight:normal;color:var(--ink);font-size:1.06rem}
+.tips span{font-size:.86rem;color:var(--muted)}
+@media (max-width:760px){.tips{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.tips{grid-template-columns:1fr}}
+.tipnote{font-size:.8rem;color:var(--muted);margin:8px 0 0}
+
+.closing{position:relative;margin-top:48px;color:#f4f3ee;background:#1b2430 url("images/tree.jpg") center 40%/cover no-repeat}
+.closing::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,20,30,.8),rgba(14,20,30,.25))}
+.closing .col{position:relative;padding-block:70px 64px}
+.closing h2{font-size:clamp(1.8rem,5vw,2.6rem);font-style:italic}
+.closing p{margin:10px 0 0;color:#dfe3e7;max-width:50ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.cta a{color:#f4f3ee;text-decoration:none;border:1px solid rgba(244,243,238,.6);border-radius:99px;padding:8px 16px;font-size:.9rem}
+.cta a:hover{background:rgba(244,243,238,.15)}
+.credits{font-size:.68rem;color:var(--muted);padding-block:14px 30px;line-height:1.6}
+
+.sitenav{background:#18263a;color:#f2f1ec;font-family:Arial,Helvetica,sans-serif;font-size:.86rem;position:sticky;top:0;z-index:10}
+.sitenav .in{max-width:960px;margin:0 auto;display:flex;align-items:center;gap:4px 16px;flex-wrap:wrap;padding:9px max(16px,env(safe-area-inset-right,0px)) 9px max(16px,env(safe-area-inset-left,0px))}
+.sitenav .brand{font-family:Georgia,"Times New Roman",serif;font-size:1rem;color:#f2f1ec;text-decoration:none;margin-right:auto}
+.sitenav a.pg{color:#b9c0c8;text-decoration:none;padding:3px 0;border-bottom:2px solid transparent;white-space:nowrap}
+.sitenav a.pg:hover{color:#f2f1ec}
+.sitenav a.pg[aria-current]{color:#f2f1ec;border-bottom-color:#d6b06a}
+@media (max-width:640px){.sitenav .in{gap:2px 12px}.sitenav .brand{flex-basis:100%}}
+body{margin:0}
+@media print{.sitenav{display:none}}
+</style>
+</head>
+<body>
+<nav class="sitenav" aria-label="Site"><div class="in"><a class="brand" href="index.html">England and Wales 2024</a><a class="pg" href="index.html" aria-current=page>Tour</a><a class="pg" href="london.html">London</a><a class="pg" href="west.html">Windsor to Wales</a><a class="pg" href="journal.html">Journal</a></div></nav>
+
+<header class="cover"><div class="col">
+  <p class="kicker">The South family · England and Wales · Thanksgiving 2024</p>
+  <h1>London, the Cotswolds, and Wales<span>Back to where our family began</span></h1>
+  <p class="tagline">London<b>·</b>Windsor<b>·</b>Bristol<b>·</b>The Cotswolds<b>·</b>Cardiff<b>·</b>Cheddar Gorge</p>
+  <p class="who">Andrew, Courtenay, Eric, Hailey, Macey, Christian, Kate, Claire, Lily, and Rachel, with Grandma and Grandpa South in Bristol</p>
+</div><span class="credit-on">The family at the Palace of Westminster</span></header>
+
+<section id="route"><div class="col">
+  <div class="sh"><span class="kicker">The route</span><h2>At a glance</h2></div>
+  <p class="lede">The whole crew, all ten of us, for Thanksgiving week of 2024. Two days in London, including a walk to the tree in St James's Park where Andrew proposed in 2000. Then the train west: Windsor Castle, a reunion with Courtenay's English family, and Bristol, where Grandma and Grandpa South were serving a mission. With them we drove a rented van through the Cotswolds and into Wales, and finished with Cheddar Gorge and Thanksgiving dinner at a Toby Carvery.</p>
+  <div class="glancewrap">
+    <div>
+      <div class="glance">
+        <div><span>When</span><b>Nov 20 to 29, 2024</b><small>8 days in Britain, over Thanksgiving</small></div>
+        <div><span>Travelers</span><b>Ten, then twelve</b><small>Parents and all eight kids, with Grandma and Grandpa from Bristol on</small></div>
+        <div><span>Fly in, fly home</span><b>London Heathrow</b><small>Direct from Salt Lake, 9 hr 45 min</small></div>
+        <div><span>Getting around</span><b>Tube, buses, and trains</b><small>Then a rented van for the Cotswolds and Wales</small></div>
+        <div><span>Driving</span><b>About 600 km</b><small>Over five days, from Bristol</small></div>
+      </div>
+      <div class="legend">
+        <a href="london.html"><i style="background:#7a2e6b"></i>London · Days 1 and 2</a>
+        <a href="west.html"><i style="background:#2e6e4a"></i>Windsor to Wales · Days 3 to 8</a>
+        <span><span class="ln"></span>Driving</span>
+        <span><span class="ln fl"></span>Trains</span>
+      </div>
+    </div>
+    <div class="map" role="img" aria-label="Relief map of southern England and Wales showing London, Windsor, Bristol, the Cotswolds around Moreton-in-Marsh, Big Pit, Cardiff, and Cheddar Gorge, with the train lines and the drives">
+    <svg viewBox="0 0 1100 555" xmlns="http://www.w3.org/2000/svg" font-family="Arial,Helvetica,sans-serif">
+<image href="map/overview-basemap.jpg" x="0" y="0" width="1100" height="555"/>
+<path d="M346.7,370.4 L347.4,368.2 L352.4,363.4 L353.3,359.1 L358.7,354.8 L362.3,348.8 L354.7,334.5 L357.8,332.6 L360.9,326.9 L374.1,313.2 L376.7,304.4 L381.2,297.0 L387.5,291.1 L392.2,278.4 L400.9,269.7 L414.9,243.2 L414.8,240.5 L418.0,234.4 L418.9,227.5 L422.7,218.2 L420.5,214.8 L420.1,209.9 L417.2,208.7 L413.5,202.5 L414.3,197.4 L411.6,182.3 L407.5,182.8 L404.3,180.7 L398.8,169.5 L409.5,169.9 L422.5,167.8 L435.6,157.5 L444.5,154.9 L450.2,150.2 L453.6,160.4 L453.3,169.6 L468.9,166.7 L476.1,168.0 L481.5,171.4 L487.1,172.0 L490.0,171.1 L503.6,173.2 L509.2,182.1 L515.0,184.3 L525.6,185.8 L530.5,188.2 L534.6,186.9 L541.0,187.1 L542.3,188.4 L545.7,186.4 L546.7,187.0 L549.9,172.2" fill="none" stroke="#fff" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M346.7,370.4 L347.4,368.2 L352.4,363.4 L353.3,359.1 L358.7,354.8 L362.3,348.8 L354.7,334.5 L357.8,332.6 L360.9,326.9 L374.1,313.2 L376.7,304.4 L381.2,297.0 L387.5,291.1 L392.2,278.4 L400.9,269.7 L414.9,243.2 L414.8,240.5 L418.0,234.4 L418.9,227.5 L422.7,218.2 L420.5,214.8 L420.1,209.9 L417.2,208.7 L413.5,202.5 L414.3,197.4 L411.6,182.3 L407.5,182.8 L404.3,180.7 L398.8,169.5 L409.5,169.9 L422.5,167.8 L435.6,157.5 L444.5,154.9 L450.2,150.2 L453.6,160.4 L453.3,169.6 L468.9,166.7 L476.1,168.0 L481.5,171.4 L487.1,172.0 L490.0,171.1 L503.6,173.2 L509.2,182.1 L515.0,184.3 L525.6,185.8 L530.5,188.2 L534.6,186.9 L541.0,187.1 L542.3,188.4 L545.7,186.4 L546.7,187.0 L549.9,172.2" fill="none" stroke="#9b3b2e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M549.9,172.2 L543.8,172.6 L532.1,170.2 L525.9,161.1 L519.6,155.8 L518.2,156.7 L514.0,150.9 L514.2,154.9 L511.6,154.3 L507.5,156.3 L498.9,166.6 L496.9,172.0 L481.5,171.4 L476.1,168.0 L468.5,166.8 L453.3,169.7 L451.8,180.8 L452.4,189.1 L446.9,199.9 L447.0,209.6 L435.5,213.4 L432.7,211.2 L426.7,212.1 L426.1,214.5 L423.3,217.0 L424.4,218.0 L420.5,214.8 L431.2,211.0 L435.6,213.2 L446.0,209.4 L447.1,199.0 L452.3,189.1 L452.7,169.5 L468.9,166.7 L476.1,168.0 L481.5,171.4 L496.8,171.9 L498.9,166.6 L507.4,156.5 L511.6,154.3 L513.6,159.6 L513.3,167.1 L515.3,167.2 L514.3,168.2 L513.3,167.1 L512.5,154.9 L508.9,148.9 L496.5,135.1 L494.5,134.4 L492.3,136.3 L492.8,134.2 L492.9,138.4 L496.0,139.7 L498.3,136.8 L509.5,149.8 L514.0,150.8 L518.2,156.7 L519.6,155.8 L525.8,161.0 L531.4,169.8 L543.8,172.6 L549.9,172.2" fill="none" stroke="#fff" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M549.9,172.2 L543.8,172.6 L532.1,170.2 L525.9,161.1 L519.6,155.8 L518.2,156.7 L514.0,150.9 L514.2,154.9 L511.6,154.3 L507.5,156.3 L498.9,166.6 L496.9,172.0 L481.5,171.4 L476.1,168.0 L468.5,166.8 L453.3,169.7 L451.8,180.8 L452.4,189.1 L446.9,199.9 L447.0,209.6 L435.5,213.4 L432.7,211.2 L426.7,212.1 L426.1,214.5 L423.3,217.0 L424.4,218.0 L420.5,214.8 L431.2,211.0 L435.6,213.2 L446.0,209.4 L447.1,199.0 L452.3,189.1 L452.7,169.5 L468.9,166.7 L476.1,168.0 L481.5,171.4 L496.8,171.9 L498.9,166.6 L507.4,156.5 L511.6,154.3 L513.6,159.6 L513.3,167.1 L515.3,167.2 L514.3,168.2 L513.3,167.1 L512.5,154.9 L508.9,148.9 L496.5,135.1 L494.5,134.4 L492.3,136.3 L492.8,134.2 L492.9,138.4 L496.0,139.7 L498.3,136.8 L509.5,149.8 L514.0,150.8 L518.2,156.7 L519.6,155.8 L525.8,161.0 L531.4,169.8 L543.8,172.6 L549.9,172.2" fill="none" stroke="#9b3b2e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M549.9,172.2 L546.7,187.0 L545.7,186.4 L542.3,188.4 L541.0,187.1 L534.6,186.9 L530.5,188.2 L525.6,185.8 L515.0,184.3 L509.2,182.1 L503.6,173.2 L490.0,171.1 L487.1,172.0 L481.5,171.4 L476.1,168.0 L468.5,166.8 L452.7,169.8 L453.5,160.2 L449.6,150.9 L444.4,155.0 L435.6,157.5 L422.4,167.9 L404.4,170.3 L396.9,169.4 L391.5,171.0 L382.6,182.4 L370.0,193.2 L366.1,195.0 L362.9,193.8 L359.5,194.8 L352.3,194.5 L340.6,201.2 L335.3,208.7 L336.5,217.5 L330.4,223.5 L327.8,223.8 L325.6,225.9 L323.7,229.2 L322.9,234.1 L319.0,237.5 L316.0,242.6 L311.2,246.4 L301.6,248.3 L297.1,252.4 L291.8,253.2 L290.5,254.9 L288.8,254.2 L285.0,255.3 L280.2,252.0 L274.5,250.2 L256.3,247.9 L249.9,239.1 L250.7,244.1 L248.9,249.2 L247.4,250.2 L244.8,248.9 L244.9,246.1 L242.0,244.5 L233.3,246.9 L232.2,251.4 L227.8,252.7 L231.5,251.8 L238.3,258.0 L238.6,273.7 L243.0,280.3 L247.2,281.9 L247.2,284.6 L250.0,288.3 L252.4,295.5 L251.4,299.3 L252.3,304.3 L251.2,308.3 L249.6,308.8 L251.1,316.3 L245.2,319.8 L243.9,322.7 L244.7,325.2 L244.0,328.7 L239.4,333.5 L230.8,335.4 L224.5,338.2 L214.5,336.3 L206.5,336.8 L201.6,341.0 L196.9,343.6 L191.4,344.6 L181.3,351.1 L184.1,353.9 L190.0,365.7 L190.3,358.9 L189.3,358.6 L190.3,358.9 L190.6,366.0 L195.2,366.3 L196.8,364.2 L201.0,362.5 L203.9,363.9 L206.1,361.2 L210.7,360.3" fill="none" stroke="#fff" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M549.9,172.2 L546.7,187.0 L545.7,186.4 L542.3,188.4 L541.0,187.1 L534.6,186.9 L530.5,188.2 L525.6,185.8 L515.0,184.3 L509.2,182.1 L503.6,173.2 L490.0,171.1 L487.1,172.0 L481.5,171.4 L476.1,168.0 L468.5,166.8 L452.7,169.8 L453.5,160.2 L449.6,150.9 L444.4,155.0 L435.6,157.5 L422.4,167.9 L404.4,170.3 L396.9,169.4 L391.5,171.0 L382.6,182.4 L370.0,193.2 L366.1,195.0 L362.9,193.8 L359.5,194.8 L352.3,194.5 L340.6,201.2 L335.3,208.7 L336.5,217.5 L330.4,223.5 L327.8,223.8 L325.6,225.9 L323.7,229.2 L322.9,234.1 L319.0,237.5 L316.0,242.6 L311.2,246.4 L301.6,248.3 L297.1,252.4 L291.8,253.2 L290.5,254.9 L288.8,254.2 L285.0,255.3 L280.2,252.0 L274.5,250.2 L256.3,247.9 L249.9,239.1 L250.7,244.1 L248.9,249.2 L247.4,250.2 L244.8,248.9 L244.9,246.1 L242.0,244.5 L233.3,246.9 L232.2,251.4 L227.8,252.7 L231.5,251.8 L238.3,258.0 L238.6,273.7 L243.0,280.3 L247.2,281.9 L247.2,284.6 L250.0,288.3 L252.4,295.5 L251.4,299.3 L252.3,304.3 L251.2,308.3 L249.6,308.8 L251.1,316.3 L245.2,319.8 L243.9,322.7 L244.7,325.2 L244.0,328.7 L239.4,333.5 L230.8,335.4 L224.5,338.2 L214.5,336.3 L206.5,336.8 L201.6,341.0 L196.9,343.6 L191.4,344.6 L181.3,351.1 L184.1,353.9 L190.0,365.7 L190.3,358.9 L189.3,358.6 L190.3,358.9 L190.6,366.0 L195.2,366.3 L196.8,364.2 L201.0,362.5 L203.9,363.9 L206.1,361.2 L210.7,360.3" fill="none" stroke="#9b3b2e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210.7,360.3 L219.0,355.6 L219.9,353.5 L218.4,350.7 L221.5,343.4 L228.4,341.3 L234.6,334.8 L239.1,333.6 L242.6,331.0 L244.6,325.9 L243.9,322.6 L245.7,319.3 L255.1,314.8 L261.5,318.8 L268.6,315.9 L274.6,315.5 L289.7,321.6 L296.3,321.2 L300.0,323.3 L304.6,323.8 L313.3,323.2 L325.5,327.6 L334.9,327.9 L343.3,325.4 L347.8,326.8 L353.2,331.6 L362.8,348.8 L358.4,355.1 L353.3,359.2 L352.5,363.4 L346.7,370.4" fill="none" stroke="#fff" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M210.7,360.3 L219.0,355.6 L219.9,353.5 L218.4,350.7 L221.5,343.4 L228.4,341.3 L234.6,334.8 L239.1,333.6 L242.6,331.0 L244.6,325.9 L243.9,322.6 L245.7,319.3 L255.1,314.8 L261.5,318.8 L268.6,315.9 L274.6,315.5 L289.7,321.6 L296.3,321.2 L300.0,323.3 L304.6,323.8 L313.3,323.2 L325.5,327.6 L334.9,327.9 L343.3,325.4 L347.8,326.8 L353.2,331.6 L362.8,348.8 L358.4,355.1 L353.3,359.2 L352.5,363.4 L346.7,370.4" fill="none" stroke="#9b3b2e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M346.7,370.4 L344.3,377.1 L341.0,378.7 L333.3,386.2 L328.5,388.0 L326.5,390.5 L321.6,392.9 L320.7,397.0 L318.0,400.6 L314.8,404.8 L310.4,407.2 L308.0,411.4 L301.7,412.5 L299.4,414.2 L297.7,422.7 L301.9,433.9 L303.9,434.5 L305.9,433.2 L303.2,434.4 L300.2,431.5 L300.6,428.8 L297.7,422.7 L299.4,414.2 L301.7,412.5 L308.0,411.4 L310.4,407.2 L314.8,404.8 L318.0,400.6 L320.7,397.0 L321.6,392.9 L326.5,390.5 L328.3,388.0 L333.3,386.2 L341.2,378.2 L344.2,377.1 L346.7,370.4" fill="none" stroke="#fff" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M346.7,370.4 L344.3,377.1 L341.0,378.7 L333.3,386.2 L328.5,388.0 L326.5,390.5 L321.6,392.9 L320.7,397.0 L318.0,400.6 L314.8,404.8 L310.4,407.2 L308.0,411.4 L301.7,412.5 L299.4,414.2 L297.7,422.7 L301.9,433.9 L303.9,434.5 L305.9,433.2 L303.2,434.4 L300.2,431.5 L300.6,428.8 L297.7,422.7 L299.4,414.2 L301.7,412.5 L308.0,411.4 L310.4,407.2 L314.8,404.8 L318.0,400.6 L320.7,397.0 L321.6,392.9 L326.5,390.5 L328.3,388.0 L333.3,386.2 L341.2,378.2 L344.2,377.1 L346.7,370.4" fill="none" stroke="#9b3b2e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M899.4,347.8 L801.1,359.4 L803.2,349.6 L346.5,370.2" fill="none" stroke="#fff" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+<path d="M899.4,347.8 L801.1,359.4 L803.2,349.6 L346.5,370.2" fill="none" stroke="#18263a" stroke-width="2.8" stroke-dasharray="2 7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M346.5,370.2 L899.4,347.8" fill="none" stroke="#fff" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+<path d="M346.5,370.2 L899.4,347.8" fill="none" stroke="#18263a" stroke-width="2.8" stroke-dasharray="2 7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="899.4" cy="347.8" r="11" fill="#7a2e6b" stroke="#fff" stroke-width="3"/>
+<text x="883.4" y="317.8" text-anchor="end" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">London</text>
+<text x="883.4" y="340.8" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Days 1–2, fly in and home</text>
+<circle cx="801.1" cy="359.4" r="11" fill="#2e6e4a" stroke="#fff" stroke-width="3"/>
+<text x="791.1" y="393.4" text-anchor="end" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Windsor</text>
+<text x="791.1" y="416.4" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Day 3</text>
+<circle cx="346.5" cy="370.2" r="11" fill="#2e6e4a" stroke="#fff" stroke-width="3"/>
+<text x="364.5" y="378.2" text-anchor="start" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Bristol</text>
+<text x="364.5" y="401.2" text-anchor="start" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Grandma and Grandpa, Days 3, 7, 8</text>
+<circle cx="549.9" cy="172.1" r="11" fill="#2e6e4a" stroke="#fff" stroke-width="3"/>
+<text x="567.9" y="162.1" text-anchor="start" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">The Cotswolds</text>
+<text x="567.9" y="185.1" text-anchor="start" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Days 4–5</text>
+<circle cx="228.0" cy="252.8" r="11" fill="#2e6e4a" stroke="#fff" stroke-width="3"/>
+<text x="210.0" y="242.8" text-anchor="end" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Big Pit</text>
+<text x="210.0" y="265.8" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Day 6</text>
+<circle cx="210.6" cy="360.0" r="11" fill="#2e6e4a" stroke="#fff" stroke-width="3"/>
+<text x="192.6" y="390.0" text-anchor="end" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Cardiff</text>
+<text x="192.6" y="413.0" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Days 6–7</text>
+<circle cx="305.7" cy="433.5" r="11" fill="#2e6e4a" stroke="#fff" stroke-width="3"/>
+<text x="323.7" y="455.5" text-anchor="start" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Cheddar Gorge</text>
+<text x="323.7" y="478.5" text-anchor="start" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Day 8</text>
+<text x="80.2" y="445.2" text-anchor="middle" font-size="22" font-style="italic" letter-spacing="3" fill="#4d6a86" opacity=".85">Bristol Channel</text>
+<text x="126.0" y="75.0" text-anchor="middle" font-size="17" letter-spacing="4" fill="#3b4452" opacity=".6">WALES</text>
+<text x="733.3" y="56.3" text-anchor="middle" font-size="17" letter-spacing="4" fill="#3b4452" opacity=".6">ENGLAND</text>
+<g transform="translate(1044 70)" fill="#18263a"><path d="M0,-28 L11,10 L0,3 L-11,10 Z"/><text y="36" text-anchor="middle" font-size="20" font-family="Georgia,serif">N</text></g>
+<g font-size="17" fill="#2b2f35"><rect x="870" y="471" width="194" height="50" rx="5" fill="#f7f6f2" fill-opacity=".85"/><line x1="883.9" y1="505" x2="1050.0" y2="505" stroke="#2b2f35" stroke-width="3"/><line x1="883.9" y1="498" x2="883.9" y2="512" stroke="#2b2f35" stroke-width="3"/><line x1="1050.0" y1="498" x2="1050.0" y2="512" stroke="#2b2f35" stroke-width="3"/><text x="883.9" y="493">0</text><text x="1050.0" y="493" text-anchor="end">50 km</text></g>
+<text x="12" y="543" font-size="14" fill="#4a4f57" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Relief: Esri, USGS · Roads: © OpenStreetMap contributors</text>
+</svg>
+    </div>
+  </div>
+</div></section>
+
+<section class="days"><div class="col">
+  <div class="sh"><span class="kicker">Itinerary</span><h2>Day by day</h2></div>
+  <div class="it">
+  <div class="r hd"><span>Day</span><span>What we did</span><span>Overnight</span></div>
+<div class="r"><span class="d" style="color:#a5803c">✈</span><div><h3><a href="journal.html#day-Go">Salt Lake to London, overnight</a></h3><span class="ov">Wed Nov 20</span></div><p class="base">In the air</p></div>
+<div class="r"><span class="d" style="color:#7a2e6b">1</span><div><h3><a href="london.html#day-1">Land at Heathrow, straight into London</a></h3><span class="ov">Thu Nov 21</span><p><span class="n">1</span>British Museum <span class="n">2</span>Harrods</p></div><p class="base">London</p></div>
+<div class="r"><span class="d" style="color:#7a2e6b">2</span><div><h3><a href="london.html#day-2">Memory lane, Westminster, and three shows</a></h3><span class="ov">Fri Nov 22</span><p><span class="n">3</span>Trafalgar Square <span class="n">4</span>The Proposal Tree <span class="n">5</span>Buckingham Palace <span class="n">6</span>Westminster <span class="n">7</span>South Bank <span class="n">8</span>Borough Market <span class="n">9</span>Spitalfields <span class="n">10</span>Hyde Park Chapel <span class="n">11</span>Hamleys <span class="n">12</span>West End</p></div><p class="base">London</p></div>
+<div class="r"><span class="d" style="color:#2e6e4a">3</span><div><h3><a href="west.html#day-3">Windsor Castle and a family reunion</a></h3><span class="ov">Sat Nov 23</span><p><span class="n">1</span>Windsor Castle <span class="n">2</span>Slough</p></div><p class="base">Bristol</p></div>
+<div class="r"><span class="d" style="color:#2e6e4a">4</span><div><h3><a href="west.html#day-4">Church in Bristol, then Gadfield Elm</a></h3><span class="ov">Sun Nov 24</span><p><span class="n">3</span>Gadfield Elm</p></div><p class="base">Moreton-in-Marsh</p></div>
+<div class="r"><span class="d" style="color:#2e6e4a">5</span><div><h3><a href="west.html#day-5">The Cotswolds and Gloucester</a></h3><span class="ov">Mon Nov 25</span><p><span class="n">4</span>Broadway <span class="n">5</span>Gloucester <span class="n">6</span>Snowshill <span class="n">7</span>Evesham</p></div><p class="base">Moreton-in-Marsh</p></div>
+<div class="r"><span class="d" style="color:#2e6e4a">6</span><div><h3><a href="west.html#day-6">Down a coal mine in Wales</a></h3><span class="ov">Tue Nov 26</span><p><span class="n">8</span>Big Pit <span class="n">9</span>St Fagans <span class="n">10</span>Cardiff</p></div><p class="base">Cardiff</p></div>
+<div class="r"><span class="d" style="color:#2e6e4a">7</span><div><h3><a href="west.html#day-7">Cardiff, and Hailey turns 21</a></h3><span class="ov">Wed Nov 27</span><p><span class="n">10</span>Cardiff</p></div><p class="base">Bristol</p></div>
+<div class="r"><span class="d" style="color:#2e6e4a">8</span><div><h3><a href="west.html#day-8">Cheddar Gorge, Thanksgiving, back to London</a></h3><span class="ov">Thu Nov 28</span><p><span class="n">11</span>Cheddar Gorge <span class="n">12</span>West End</p></div><p class="base">Near Heathrow</p></div>
+<div class="r"><span class="d" style="color:#a5803c">✈</span><div><h3><a href="journal.html#day-Home">Heathrow to Salt Lake</a></h3><span class="ov">Fri Nov 29</span></div><p class="base">In the air</p></div>
+  </div>
+</div></section>
+
+<section><div class="col">
+  <div class="sh"><span class="kicker">Two parts</span><h2>Where we went</h2></div>
+  <div class="islands">
+    <a class="isl" href="london.html" style="--c:#7a2e6b"><img src="images/tree.jpg" alt="The whole family under the Proposal Tree in St James's Park"><div class="tx"><span class="when">Days 1 and 2</span><h3>London</h3><p>The British Museum, lunch in a Harrods stairwell, the walk from Trafalgar Square to the Proposal Tree, Westminster, markets, Hamleys, and three West End shows in one night.</p></div></a>
+    <a class="isl" href="west.html" style="--c:#2e6e4a"><img src="images/castlegroup.jpg" alt="The family at Cardiff Castle"><div class="tx"><span class="when">Days 3 to 8</span><h3>Windsor to Wales</h3><p>Windsor Castle and a family reunion, Gadfield Elm Chapel, Cotswold villages and Gloucester's Hogwarts cloisters, a coal mine and Cardiff Castle, and Cheddar Gorge, with Grandma and Grandpa.</p></div></a>
+  </div>
+</div></section>
+
+<section><div class="col">
+  <div class="sh"><span class="kicker">If you go</span><h2>What we'd tell a friend</h2></div>
+  <div class="tips"><div><b>Stash your bags and go</b><span>We landed mid-morning, took the Elizabeth line to Paddington, and paid a shop near the station to hold our bags, so we could see the city on Day 1 and push through the jet lag.</span></div><div><b>Ride on top</b><span>The top deck of a double-decker bus is the best way to see London between stops. We rode them all over the city, and the kids loved it.</span></div><div><b>The Harrods deli is takeout</b><span>Almost nobody eats there, so there's nowhere to sit. We ate in a stairwell, and it became one of our favorite memories anyway.</span></div><div><b>Split up for the shows</b><span>With ten people and different tastes, we split up on the second night and saw three different shows. Everyone got the one they wanted.</span></div><div><b>Trains, then a van</b><span>Trains from London to Windsor, Slough, and Bristol; a rented van (plus Grandma and Grandpa's car) for the Cotswolds and Wales, where the sights are spread out.</span></div><div><b>Check the dates</b><span>We missed London's first Giving Machine by a week, and rain cut the Changing of the Guard at Windsor short. Worth checking both before you go.</span></div></div>
+  <p class="tipnote">From Courtenay's posts on the family blog, which have the details.</p>
+</div></section>
+
+<footer class="closing"><div class="col">
+  <h2>"Back to where our family began"</h2>
+  <p>Eight days, two countries, nine fridge magnets, three shows in one night, and Thanksgiving with Yorkshire puddings.</p>
+  <p class="cta"><a href="journal.html">Every blog post</a></p>
+</div></footer>
+<div class="col credits">Photos and stories from the family blog, <a href="https://andrewandcourtenay.blogspot.com/">andrewandcourtenay.blogspot.com</a>. Maps: relief and London basemap by Esri (with USGS, HERE, and Garmin); roads © OpenStreetMap contributors, routed with OSRM.</div>
+</body>
+</html>

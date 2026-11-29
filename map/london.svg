@@ -1,0 +1,34 @@
+<svg viewBox="0 0 1200 572" xmlns="http://www.w3.org/2000/svg" font-family="Arial,Helvetica,sans-serif">
+<image href="{{basemap:london}}" x="0" y="0" width="1200" height="572"/>
+<text x="119.9" y="174.3" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#3b4452" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Paddington</text>
+<text x="223.2" y="98.5" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#2b2f35" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Our flat</text>
+<text x="614.6" y="114.0" text-anchor="start" font-family="Georgia,serif" font-size="24" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">British Museum</text>
+<text x="275.3" y="433.3" text-anchor="start" font-family="Georgia,serif" font-size="24" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Harrods</text>
+<text x="604.3" y="295.8" text-anchor="start" font-family="Georgia,serif" font-size="24" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Trafalgar Square</text>
+<text x="515.6" y="335.6" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">The Proposal Tree</text>
+<text x="426.9" y="403.2" text-anchor="end" font-family="Georgia,serif" font-size="24" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Buckingham Palace</text>
+<text x="597.1" y="437.7" text-anchor="end" font-family="Georgia,serif" font-size="24" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Westminster</text>
+<text x="708.4" y="400.2" text-anchor="start" font-family="Georgia,serif" font-size="24" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">South Bank</text>
+<text x="928.1" y="365.4" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Borough Market</text>
+<text x="1051.3" y="127.0" text-anchor="end" font-family="Georgia,serif" font-size="24" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Spitalfields</text>
+<text x="145.3" y="467.3" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Hyde Park Chapel</text>
+<text x="442.9" y="215.0" text-anchor="end" font-family="Georgia,serif" font-size="24" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Hamleys</text>
+<text x="559.7" y="212.5" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">West End</text>
+<rect x="128.9" y="175.3" width="14" height="14" fill="#3b4452" stroke="#fff" stroke-width="2.5" transform="rotate(45 135.9 182.3)"/>
+<path d="M196.2,117.5 V106.5 L207.2,96.5 L218.2,106.5 V117.5 Z" fill="#7a2e6b" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="590.6" cy="122.0" r="16" fill="#18263a" stroke="#fff" stroke-width="3"/><text x="590.6" y="129.0" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#fff">1</text>
+<circle cx="251.3" cy="423.3" r="16" fill="#18263a" stroke="#fff" stroke-width="3"/><text x="251.3" y="430.3" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#fff">2</text>
+<circle cx="580.3" cy="293.8" r="16" fill="#18263a" stroke="#fff" stroke-width="3"/><text x="580.3" y="300.8" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#fff">3</text>
+<circle cx="515.6" cy="361.6" r="16" fill="#18263a" stroke="#fff" stroke-width="3"/><text x="515.6" y="368.6" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#fff">4</text>
+<circle cx="450.9" cy="393.2" r="16" fill="#18263a" stroke="#fff" stroke-width="3"/><text x="450.9" y="400.2" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#fff">5</text>
+<circle cx="613.1" cy="403.7" r="16" fill="#18263a" stroke="#fff" stroke-width="3"/><text x="613.1" y="410.7" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#fff">6</text>
+<circle cx="684.4" cy="390.2" r="16" fill="#18263a" stroke="#fff" stroke-width="3"/><text x="684.4" y="397.2" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#fff">7</text>
+<circle cx="928.1" cy="331.4" r="16" fill="#18263a" stroke="#fff" stroke-width="3"/><text x="928.1" y="338.4" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#fff">8</text>
+<circle cx="1075.3" cy="119.0" r="16" fill="#18263a" stroke="#fff" stroke-width="3"/><text x="1075.3" y="126.0" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#fff">9</text>
+<circle cx="145.3" cy="429.3" r="16" fill="#18263a" stroke="#fff" stroke-width="3"/><text x="145.3" y="436.3" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#fff">10</text>
+<circle cx="466.9" cy="223.0" r="16" fill="#18263a" stroke="#fff" stroke-width="3"/><text x="466.9" y="230.0" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#fff">11</text>
+<circle cx="559.7" cy="236.5" r="16" fill="#18263a" stroke="#fff" stroke-width="3"/><text x="559.7" y="243.5" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#fff">12</text>
+<g transform="translate(1144 70)" fill="#18263a"><path d="M0,-28 L11,10 L0,3 L-11,10 Z"/><text y="36" text-anchor="middle" font-size="20" font-family="Georgia,serif">N</text></g>
+<g font-size="17" fill="#2b2f35"><rect x="1001" y="488" width="163" height="50" rx="5" fill="#f7f6f2" fill-opacity=".85"/><line x1="1014.7" y1="522" x2="1150.0" y2="522" stroke="#2b2f35" stroke-width="3"/><line x1="1014.7" y1="515" x2="1014.7" y2="529" stroke="#2b2f35" stroke-width="3"/><line x1="1150.0" y1="515" x2="1150.0" y2="529" stroke="#2b2f35" stroke-width="3"/><text x="1014.7" y="510">0</text><text x="1150.0" y="510" text-anchor="end">1 km</text></g>
+<text x="12" y="560" font-size="14" fill="#4a4f57" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Basemap: Esri, HERE, Garmin, © OpenStreetMap contributors</text>
+</svg>

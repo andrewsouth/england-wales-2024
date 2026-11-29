@@ -1,0 +1,29 @@
+{
+ "london": {
+  "british-museum": 1,
+  "harrods": 2,
+  "trafalgar": 3,
+  "proposal-tree": 4,
+  "buckingham": 5,
+  "westminster": 6,
+  "southbank": 7,
+  "borough": 8,
+  "spitalfields": 9,
+  "hyde-park-chapel": 10,
+  "hamleys": 11,
+  "west-end": 12
+ },
+ "west": {
+  "windsor": 1,
+  "slough": 2,
+  "gadfield": 3,
+  "broadway": 4,
+  "gloucester": 5,
+  "snowshill": 6,
+  "evesham": 7,
+  "big-pit": 8,
+  "st-fagans": 9,
+  "cardiff": 10,
+  "cheddar": 11
+ }
+}

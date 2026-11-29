@@ -1,0 +1,15 @@
+# england-wales-2024
+
+Website for the South family's England and Wales trip over Thanksgiving (Nov 20 to 29, 2024), built after the fact from the family blog, andrewandcourtenay.blogspot.com (Courtenay's posts "England - On Our Way!" through "England - Day 8"). Same format and code as `new-zealand-2018`: a tour page, a London page, a Windsor-to-Wales page (`west.html`), and a journal page. Meant for GitHub Pages at https://andrewsouth.github.io/england-wales-2024/ (repo `andrewsouth/england-wales-2024`; not pushed yet as of Nov 29, 2026). Andrew calls it "the London trip."
+
+- **The trip data is `data/trip.json`** (places with lat/lon, days with text, photos, and blog post slugs, tips, trains). Edit there, not in the built pages. The field `island` means region (`london`, `west`, `travel`); the name is kept so the code matches the New Zealand site.
+- `data/blog-posts.json` is the 9 England posts from the blog's public feed (title, date, URL, image URLs, plain text). Feed: `https://andrewandcourtenay.blogspot.com/feeds/posts/default?alt=json&max-results=150&start-index=N`.
+- Dates: Day 7 was Hailey's 21st birthday (Wed Nov 27) and Day 8 was Thanksgiving, so Day 1 was Thu Nov 21. The blog's Day 2 post says "2025" for the Proposal Tree visit; it was 2024.
+- Sources are `src/*.html` plus `region.css`. `python3 build.py` writes the four pages to the root. Always rebuild and commit the built pages with the sources. The build fails on an unfilled placeholder, a missing photo, or a price ($ or £ and a number).
+- Photos: `python3 tools/photos.py` downloads the picks in `PICKS` (max 1600 px) into `images/`. Picks are (post number, photo number) in `data/blog-posts.json`. To swap one, change the pair, move the old JPEG to the Trash, rerun.
+- Maps: run from `map/`: `tiles.py` (Esri tiles into git-ignored `map/tiles/`; relief for the overview and west maps, light gray streets for London), `route.py` (van drives from OSRM into `route.json`), `build_map.py` (SVGs, basemaps, `numbers.json`). Extents in `map/maps.py`; label positions are `LABEL` in `build_map.py`. Trains are dotted, not routed; London days get no lines. Approximate points: the London flat near Edgware Road, the Slough reunion, the Heathrow hotel.
+- python3 on Andrew's Macs has no HTTPS certificates set up; scripts fetch through curl.
+- **Privacy:** first names of the immediate family (Andrew, Courtenay, and the eight kids: Eric, Hailey, Macey, Christian, Kate, Claire, Lily, Rachel) and "Grandma and Grandpa South" follow the Italy and New Zealand rule. Courtenay's English relatives are not named ("Courtenay's English family", "her Nan"). No prices, flight numbers, or booking details.
+- Style: AJS (Georgia headings, Arial body, navy #002E5D). London #7a2e6b, Windsor to Wales #2e6e4a, travel days #a5803c.
+- `trip.json` is this trip's card for the travel atlas (`../travel`). After the site is live, run `./travel add ../england-wales-2024` from the travel repo.
+- Local preview: `python3 -m http.server 8772` here, then open http://localhost:8772/.
